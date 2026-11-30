@@ -1,1 +1,3 @@
 Monthly expense summary enabled
+Monthly budget: 5000
+Savings target: 1000
